@@ -59,7 +59,7 @@ flowchart TD
 | Lost reply | Separate live Paseo tests recovered the original run after a lost launch reply and confirmed the original assignment after a lost send reply. Concurrent confirmations and missing evidence also have [automated tests with a simulated dispatcher](test/dispatch-once.test.ts). |
 | Fix and review again | [PR #41's review record](https://github.com/0xroylee/skill-mono/pull/41) shows that the first review found two problems. One correction fixed both and the second review passed. A live run that reaches the two-fix limit and opens a sub-issue remains unverified. |
 
-The [benchmark](bench/initial-delivery.mjs) measures local handoff and retry time. A fully unattended issue-to-PR run is still unverified.
+The [benchmark](bench/initial-delivery.mjs) measures local handoff and retry time. A fully unattended issue-to-PR run is still unverified. To test a request from a Lark thread through to a reviewed PR, follow the [Lark-to-PR checklist](lark-to-pr-checklist.md).
 
 <details>
 <summary>Issue forms and workflow steps</summary>
